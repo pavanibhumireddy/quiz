@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Which country is famous for investing pizza?",
+    option1: "France",
+    option2: "Italy",
+    option3: "Greece",
+    option4: "Spain",
+    ans: 2,
+  },
+  {
+    question: "Which continent has the highest number of countries?",
+    option1: "Asia",
+    option2: "Europe",
+    option3: "North America",
+    option4: "Africa",
+    ans: 4,
+  },
+  {
+    question: "What is the capital of  India?",
+    option1: "Spam",
+    option2: "New Delhi",
+    option3: "Ottawa",
+    option4: "Bin",
+    ans: 2,
+  },
+  {
+    question: "In what year did World War 2 end?",
+    option1: "1943",
+    option2: "1944",
+    option3: "1945",
+    option4: "1946",
+    ans: 3,
+  },
+  {
+    question: "Which planet is known as the Red Planet?",
+    option1: "Venus",
+    option2: "Jupiter",
+    option3: "Mars",
+    option4: "Saturn",
+    ans: 3,
+  },
+];
